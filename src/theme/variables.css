@@ -1,0 +1,27 @@
+/* src/theme/variables.css */
+
+:root {
+  --ion-color-primary: #2196f3;
+  --ion-color-primary-rgb: 33, 150, 243;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #1d84d6;
+  --ion-color-primary-tint: #37a1f4;
+
+  --ion-color-secondary: #546e7a;
+  --ion-color-secondary-rgb: 84, 110, 122;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-shade: #4a616b;
+  --ion-color-secondary-tint: #657d87;
+
+  --ion-background-color: #f5f5f5;
+  --ion-item-background: #fffde7;
+
+  --crypto-card-bg: #fffde7;
+  --crypto-card-border: #e8e8e8;
+  --crypto-rank-color: #333333;
+  --crypto-symbol-color: #111111;
+  --crypto-name-color: #666666;
+  --crypto-price-color: #1a1a1a;
+  --crypto-label-color: #999999;
+}
